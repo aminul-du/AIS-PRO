@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-25T03:00:02Z",
+  "timestamp": "2026-12-01T21:34:31Z",
   "node": "MCORE-FDR-AIS-001",
   "overall_status": "DEGRADED",
   "layers": {
@@ -12,7 +12,7 @@
       "status": "GREEN"
     },
     "dns_tunnel": {
-      "observed": "pulse=NONE, mcp=NONE",
+      "observed": "pulse=;; communications error to 1.1.1.1#53: timed out, mcp=NONE",
       "status": "ALERT"
     },
     "zero_trust_access": {
@@ -28,7 +28,7 @@
       "status": "ALERT"
     },
     "git_sync": {
-      "observed": "branch=chore/ais-pro-governance, head=dfcc787",
+      "observed": "branch=chore/ais-pro-governance, head=aaf8d63",
       "status": "GREEN"
     }
   }
