@@ -1,0 +1,28 @@
+[Unit]
+Description=MCore Sovereign Service (%i) — Meticulous Core Ltd.
+Documentation=file:///opt/mcore/MASTER-AGENT-SPEC.md
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=mcoreai
+Group=mcoreai
+WorkingDirectory=/opt/mcore/DUCSE-PMICS-PMSA/%i
+EnvironmentFile=-/opt/mcore/secrets/%i.env
+Environment=PYTHONUNBUFFERED=1
+Environment=AUTHORITY_ID=MCORE-FDR-AIS-001
+ExecStart=/opt/mcore/DUCSE-PMICS-PMSA/%i/.venv/bin/python3 /opt/mcore/DUCSE-PMICS-PMSA/%i/main.py
+Restart=always
+RestartSec=3
+MemoryMax=256M
+CPUQuota=50%
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/opt/mcore/DUCSE-PMICS-PMSA/%i /opt/mcore/reports /tmp
+ReadOnlyPaths=/opt/mcore/secrets
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
