@@ -4,7 +4,7 @@
   "ssot_spec": "MCORE-MASTER-SSOT-2026Q4",
   "founder_id": "MCORE-FDR-AIS-001",
   "host": "MCORE-FDR-AIS-001",
-  "updated_utc": "20261217T004200Z",
+  "updated_utc": "20261217T011021Z",
   "security_gate": {
     "aisec_endpoint": "http://127.0.1.29:8109",
     "secrets_root": "/opt/mcore/secrets",
@@ -26,7 +26,7 @@
     "isolated-mcore": {
       "workspace": "/opt/mcore/AIS-ENG",
       "edge_worker": "ais-cf-ai-gw",
-      "deployment_version": "1610bf1d-e1dd-477e-850a-4ecbeeacf0ad",
+      "deployment_version": "09fce6d8-aea3-4954-8306-62917a4e0275",
       "mcp_bus": "https://mcp.mcoreai.com/mcp"
     }
   },
