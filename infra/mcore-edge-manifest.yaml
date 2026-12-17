@@ -15,4 +15,4 @@ cloudflare:
   ingress:
     - { hostname: "arena.mcoreai.com", service: "http://127.0.0.1:18088" }
     - { hostname: "mcp.mcoreai.com",   service: "http://127.0.0.1:18089" }
-    - { hostname: "pulse.mcoreai.com", service: "http://127.0.0.1:18090" }
+    - { hostname: "pulse.mcoreai.com", service: "http://127.0.0.1:18091" }
