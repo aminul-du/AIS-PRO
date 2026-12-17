@@ -1,0 +1,37 @@
+{
+  "policy_id": "MCORE-GOV-CF-AI-MCP-2026Q4",
+  "tracking_hash": "#CF-AI-MCP",
+  "ssot_spec": "MCORE-MASTER-SSOT-2026Q4",
+  "founder_id": "MCORE-FDR-AIS-001",
+  "host": "MCORE-FDR-AIS-001",
+  "updated_utc": "20261217T004200Z",
+  "security_gate": {
+    "aisec_endpoint": "http://127.0.1.29:8109",
+    "secrets_root": "/opt/mcore/secrets",
+    "secret_file_mode": "0600",
+    "zero_home_pollution": true,
+    "zero_deletion_archive": "/opt/mcore/_archive-legacy"
+  },
+  "strict_fabric_zones": {
+    "isolated-shorborno": {
+      "workspace": "/opt/mcore/DUCSE-PMICS-PMSA",
+      "domains": [
+        "shorborno.ai",
+        "ais.shorborno.ai",
+        "shorbornoai.com",
+        "shorbornoai.live"
+      ],
+      "gateway": "http://127.0.0.1:19083"
+    },
+    "isolated-mcore": {
+      "workspace": "/opt/mcore/AIS-ENG",
+      "edge_worker": "ais-cf-ai-gw",
+      "deployment_version": "1610bf1d-e1dd-477e-850a-4ecbeeacf0ad",
+      "mcp_bus": "https://mcp.mcoreai.com/mcp"
+    }
+  },
+  "approved_mcp_servers": [
+    "mcore-bridge",
+    "ducse-pmics-pmsa-fs"
+  ]
+}
